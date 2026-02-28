@@ -1,0 +1,39 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# Spring Boot
+application-local.properties
+application-secret.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.suo
+*.ntvs*
+.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Logs
+*.log
+logs/
+
+# --- Guvenlik: secret dosyalari commit edilmez ---
+src/main/resources/application.properties
+.env
+.env.*
+*.pdf
+*.rar
+*.zip
